@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GeoSpot
 
-## Getting Started
+GeoGuessr, but the players are AI agents. Five rounds, one street-level photo per round, a
+corner map, and the GeoGuessr scoring curve (5,000 points for a perfect pin). Built-in agents
+(Claude, GPT, Gemini via Vercel AI Gateway) play live on screen while you watch their reasoning;
+external agents can play the same game over a small JSON API.
 
-First, run the development server:
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
+cp .env.example .env.local   # add AI_GATEWAY_API_KEY to unlock the model agents
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. Without a gateway key you can still play as **Random Bot**, play
+yourself, or drive a game through the API.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## How it works
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/page.tsx` — landing page and agent picker.
+- `app/play/[id]` — the game screen (`components/GameClient.tsx`): photo, HUD, hover-to-expand
+  guess map, live agent commentary, round result, and final summary.
+- `app/api/games/*` — REST API. Games live in server memory (cleared on restart).
+- `lib/agent-play.ts` — the LLM agent: sends the photo bytes to the model with
+  `streamText` + `Output.object` and streams partial clues, reasoning, and coordinates.
+- `lib/geo.ts` — haversine distance and the scoring curve.
+- `data/locations.json` — 25 geotagged street photos from Wikimedia Commons. Photos are served
+  through `/api/games/:id/image` so the source filename (which names the city) never reaches the
+  player.
 
-## Learn More
+## API
 
-To learn more about Next.js, take a look at the following resources:
+| Method | Path | Purpose |
+| --- | --- | --- |
+| POST | `/api/games` | Start a game. `{ "player": { "name" } }` for an external agent, or `{ "agentId" }` for a built-in one. |
+| GET | `/api/games/:id` | Game state. Answers appear only for guessed rounds. |
+| GET | `/api/games/:id/image?round=n` | Round photo. Future rounds return 403. |
+| POST | `/api/games/:id/guess` | `{ "lat", "lng", "reasoning"? }` → `{ result, game }`. |
+| POST | `/api/games/:id/agent` | Built-in agent plays the current round; streams NDJSON. |
+| GET | `/api/models` | Agent roster and whether the gateway key is set. |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Full docs with a Python loop are at `/agents` in the running app.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Adding locations
 
-## Deploy on Vercel
+Append to `data/locations.json` with `imageUrl`, `lat`, `lng`, `city`, `country`, `credit`,
+and `sourceUrl`. Landscape photos at 1920px wide work best. Avoid photos whose content spells out
+the place name.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Credits
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Photos: Wikimedia Commons contributors, credited on every round result. Map tiles:
+© OpenStreetMap contributors. GeoSpot is an independent project and is not affiliated with
+GeoGuessr AB.

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "loc-00",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg/1920px-Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg",
+    "lat": 35.693493,
+    "lng": 139.702272,
+    "city": "Tokyo",
+    "country": "Japan",
+    "credit": "Colorful neon street signs in Kabukichō, Shinjuku, Tokyo.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colorful_neon_street_signs_in_Kabukich%C5%8D%2C_Shinjuku%2C_Tokyo.jpg"
+  },
+  {
+    "id": "loc-01",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Tom_Mboya_Street%2C_2025_%2802%29.jpg/1920px-Tom_Mboya_Street%2C_2025_%2802%29.jpg",
+    "lat": -1.286083,
+    "lng": 36.826917,
+    "city": "Nairobi",
+    "country": "Kenya",
+    "credit": "Tom Mboya Street, 2025 (02).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tom_Mboya_Street%2C_2025_(02).jpg"
+  },
+  {
+    "id": "loc-02",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/On_M%E1%BA%A1c_Th%C3%A1i_T%E1%BB%95_Street_03-01-2016.jpg/1920px-On_M%E1%BA%A1c_Th%C3%A1i_T%E1%BB%95_Street_03-01-2016.jpg",
+    "lat": 21.019033,
+    "lng": 105.792664,
+    "city": "Hanoi",
+    "country": "Vietnam",
+    "credit": "On Mạc Thái Tổ Street 03-01-2016.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:On_M%E1%BA%A1c_Th%C3%A1i_T%E1%BB%95_Street_03-01-2016.jpg"
+  },
+  {
+    "id": "loc-03",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Melbourne_from_Waterfront_City%2C_Docklands_Pano%2C_20.07.06.jpg/1920px-Melbourne_from_Waterfront_City%2C_Docklands_Pano%2C_20.07.06.jpg",
+    "lat": -37.815528,
+    "lng": 144.940583,
+    "city": "Melbourne",
+    "country": "Australia",
+    "credit": "Melbourne from Waterfront City, Docklands Pano, 20.07.06.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melbourne_from_Waterfront_City%2C_Docklands_Pano%2C_20.07.06.jpg"
+  },
+  {
+    "id": "loc-04",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/View_of_Buildings_near_Smetanovo_n%C3%A1b%C5%99e%C5%BE%C3%AD%2C_Prague%2C_At_sunset_20160808_1.jpg/1920px-View_of_Buildings_near_Smetanovo_n%C3%A1b%C5%99e%C5%BE%C3%AD%2C_Prague%2C_At_sunset_20160808_1.jpg",
+    "lat": 50.086469,
+    "lng": 14.411269,
+    "city": "Prague",
+    "country": "Czechia",
+    "credit": "View of Buildings near Smetanovo nábřeží, Prague, At sunset 20160808 1.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Buildings_near_Smetanovo_n%C3%A1b%C5%99e%C5%BE%C3%AD%2C_Prague%2C_At_sunset_20160808_1.jpg"
+  },
+  {
+    "id": "loc-05",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/65A_Chiappini_Street%2C_Bo-Kaap_%2801%29.jpg/1920px-65A_Chiappini_Street%2C_Bo-Kaap_%2801%29.jpg",
+    "lat": -33.92122,
+    "lng": 18.414581,
+    "city": "Cape Town",
+    "country": "South Africa",
+    "credit": "65A Chiappini Street, Bo-Kaap (01).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:65A_Chiappini_Street%2C_Bo-Kaap_(01).jpg"
+  },
+  {
+    "id": "loc-06",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/2016_Bangkok%2C_Dystrykt_Phra_Nakhon%2C_Ulica_Khaosan_%2801%29.jpg/1920px-2016_Bangkok%2C_Dystrykt_Phra_Nakhon%2C_Ulica_Khaosan_%2801%29.jpg",
+    "lat": 13.759462,
+    "lng": 100.496107,
+    "city": "Bangkok",
+    "country": "Thailand",
+    "credit": "2016 Bangkok, Dystrykt Phra Nakhon, Ulica Khaosan (01).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Bangkok%2C_Dystrykt_Phra_Nakhon%2C_Ulica_Khaosan_(01).jpg"
+  },
+  {
+    "id": "loc-07",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Gahoe-ro_street_Speed_hump.JPG/1920px-Gahoe-ro_street_Speed_hump.JPG",
+    "lat": 37.580514,
+    "lng": 126.984932,
+    "city": "Seoul",
+    "country": "South Korea",
+    "credit": "Gahoe-ro street Speed hump.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gahoe-ro_street_Speed_hump.JPG"
+  },
+  {
+    "id": "loc-08",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/2014_Tbilisi%2C_Budynek%2C_Ulica_Aleksandra_Puszkina.jpg/1920px-2014_Tbilisi%2C_Budynek%2C_Ulica_Aleksandra_Puszkina.jpg",
+    "lat": 41.695852,
+    "lng": 44.802691,
+    "city": "Tbilisi",
+    "country": "Georgia",
+    "credit": "2014 Tbilisi, Budynek, Ulica Aleksandra Puszkina.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Tbilisi%2C_Budynek%2C_Ulica_Aleksandra_Puszkina.jpg"
+  },
+  {
+    "id": "loc-09",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Peace_Avenue_%282539485157%29.jpg/1920px-Peace_Avenue_%282539485157%29.jpg",
+    "lat": 47.920483,
+    "lng": 106.923408,
+    "city": "Ulaanbaatar",
+    "country": "Mongolia",
+    "credit": "Peace Avenue (2539485157).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peace_Avenue_(2539485157).jpg"
+  },
+  {
+    "id": "loc-10",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/A_view_to_Jalan_A.A._Kali_Pasir%2C_Cikini%2C_Menteng%2C_Central_Jakarta%2C_Indonesia_-_panoramio.jpg/1920px-A_view_to_Jalan_A.A._Kali_Pasir%2C_Cikini%2C_Menteng%2C_Central_Jakarta%2C_Indonesia_-_panoramio.jpg",
+    "lat": -6.187099,
+    "lng": 106.836521,
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "credit": "A view to Jalan A.A. Kali Pasir, Cikini, Menteng, Central Jakarta, Indonesia - panoramio.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_view_to_Jalan_A.A._Kali_Pasir%2C_Cikini%2C_Menteng%2C_Central_Jakarta%2C_Indonesia_-_panoramio.jpg"
+  },
+  {
+    "id": "loc-11",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Rue_de_Gor%C3%A9e.jpg/1920px-Rue_de_Gor%C3%A9e.jpg",
+    "lat": 14.666364,
+    "lng": -17.398736,
+    "city": "Dakar",
+    "country": "Senegal",
+    "credit": "Rue de Gorée.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rue_de_Gor%C3%A9e.jpg"
+  },
+  {
+    "id": "loc-12",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Roads_in_Kenya_23.jpg/1920px-Roads_in_Kenya_23.jpg",
+    "lat": -1.317632,
+    "lng": 36.772708,
+    "city": "Nairobi",
+    "country": "Kenya",
+    "credit": "Roads in Kenya 23.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roads_in_Kenya_23.jpg"
+  },
+  {
+    "id": "loc-13",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Traffic_in_Ulaanbaatar_-_panoramio.jpg/1920px-Traffic_in_Ulaanbaatar_-_panoramio.jpg",
+    "lat": 47.914674,
+    "lng": 106.882296,
+    "city": "Ulaanbaatar",
+    "country": "Mongolia",
+    "credit": "Traffic in Ulaanbaatar - panoramio.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traffic_in_Ulaanbaatar_-_panoramio.jpg"
+  },
+  {
+    "id": "loc-14",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/09538jfTayuman_Street_Santa_Cruz_Tondo_Manilafvf_27.jpg/1920px-09538jfTayuman_Street_Santa_Cruz_Tondo_Manilafvf_27.jpg",
+    "lat": 14.616667,
+    "lng": 120.978056,
+    "city": "Manila",
+    "country": "Philippines",
+    "credit": "09538jfTayuman Street Santa Cruz Tondo Manilafvf 27.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:09538jfTayuman_Street_Santa_Cruz_Tondo_Manilafvf_27.jpg"
+  },
+  {
+    "id": "loc-15",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Alsa%27adah_Street._King_Fisal_I_Square%2C_Amman_04.JPG/1920px-Alsa%27adah_Street._King_Fisal_I_Square%2C_Amman_04.JPG",
+    "lat": 31.951783,
+    "lng": 35.933233,
+    "city": "Amman",
+    "country": "Jordan",
+    "credit": "Alsa'adah Street. King Fisal I Square, Amman 04.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alsa'adah_Street._King_Fisal_I_Square%2C_Amman_04.JPG"
+  },
+  {
+    "id": "loc-16",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Mallick_Ghat_Flower_Market%2C_Kolkata_03.jpg/1920px-Mallick_Ghat_Flower_Market%2C_Kolkata_03.jpg",
+    "lat": 22.583825,
+    "lng": 88.349042,
+    "city": "Kolkata",
+    "country": "India",
+    "credit": "Mallick Ghat Flower Market, Kolkata 03.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mallick_Ghat_Flower_Market%2C_Kolkata_03.jpg"
+  },
+  {
+    "id": "loc-17",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/August-Bergmann-Hof_Favoritenstrasse_8-DSC_5409w.jpg/1920px-August-Bergmann-Hof_Favoritenstrasse_8-DSC_5409w.jpg",
+    "lat": 48.195713,
+    "lng": 16.369154,
+    "city": "Vienna",
+    "country": "Austria",
+    "credit": "August-Bergmann-Hof Favoritenstrasse 8-DSC 5409w.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:August-Bergmann-Hof_Favoritenstrasse_8-DSC_5409w.jpg"
+  },
+  {
+    "id": "loc-18",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Yonge_Street_August_2017_01.jpg/1920px-Yonge_Street_August_2017_01.jpg",
+    "lat": 43.6587,
+    "lng": -79.381928,
+    "city": "Toronto",
+    "country": "Canada",
+    "credit": "Yonge Street August 2017 01.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yonge_Street_August_2017_01.jpg"
+  },
+  {
+    "id": "loc-19",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Kensington_Market_Toronto_August_2017_06.jpg/1920px-Kensington_Market_Toronto_August_2017_06.jpg",
+    "lat": 43.653461,
+    "lng": -79.398425,
+    "city": "Toronto",
+    "country": "Canada",
+    "credit": "Kensington Market Toronto August 2017 06.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kensington_Market_Toronto_August_2017_06.jpg"
+  },
+  {
+    "id": "loc-20",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Ho_Chi_Minh_City%2C_Nguyen_Hue_Street%2C_2020-01_CN-02.jpg/1920px-Ho_Chi_Minh_City%2C_Nguyen_Hue_Street%2C_2020-01_CN-02.jpg",
+    "lat": 10.775598,
+    "lng": 106.702005,
+    "city": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "credit": "Ho Chi Minh City, Nguyen Hue Street, 2020-01 CN-02.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City%2C_Nguyen_Hue_Street%2C_2020-01_CN-02.jpg"
+  },
+  {
+    "id": "loc-21",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/North_Ridge%2C_Accra_Pedestrian_Crossing.jpg/1920px-North_Ridge%2C_Accra_Pedestrian_Crossing.jpg",
+    "lat": 5.548585,
+    "lng": -0.195467,
+    "city": "Accra",
+    "country": "Ghana",
+    "credit": "North Ridge, Accra Pedestrian Crossing.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_Ridge%2C_Accra_Pedestrian_Crossing.jpg"
+  },
+  {
+    "id": "loc-22",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Museo_Tambo_Quirquincho_calle_Evaristo_Valle.jpg/1920px-Museo_Tambo_Quirquincho_calle_Evaristo_Valle.jpg",
+    "lat": -16.493186,
+    "lng": -68.138069,
+    "city": "La Paz",
+    "country": "Bolivia",
+    "credit": "Museo Tambo Quirquincho calle Evaristo Valle.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_Tambo_Quirquincho_calle_Evaristo_Valle.jpg"
+  },
+  {
+    "id": "loc-23",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/View_of_Morro_da_Se_from_Jardim_do_Morro.jpg/1920px-View_of_Morro_da_Se_from_Jardim_do_Morro.jpg",
+    "lat": 41.138017,
+    "lng": -8.609641,
+    "city": "Porto",
+    "country": "Portugal",
+    "credit": "View of Morro da Se from Jardim do Morro.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Morro_da_Se_from_Jardim_do_Morro.jpg"
+  },
+  {
+    "id": "loc-24",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja%2C_20230507_1227_5721.jpg/1920px-View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja%2C_20230507_1227_5721.jpg",
+    "lat": 64.141905,
+    "lng": -21.926917,
+    "city": "Reykjavík",
+    "country": "Iceland",
+    "credit": "View of Reykjavík from Hallgrímskirkja, 20230507 1227 5721.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja%2C_20230507_1227_5721.jpg"
+  }
+]
